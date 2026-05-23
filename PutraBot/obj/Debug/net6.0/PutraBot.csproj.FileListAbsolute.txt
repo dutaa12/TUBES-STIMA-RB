@@ -68,3 +68,4 @@ C:\Users\akbar\OneDrive\Documents\ITERA\SEMESTER 4\STIMA\ROBOCODE TANK ROYALE\FI
 C:\Users\akbar\OneDrive\Documents\ITERA\SEMESTER 4\STIMA\ROBOCODE TANK ROYALE\FINAL BOT\PutraBot\obj\Debug\net6.0\PutraBot.pdb
 C:\Users\akbar\OneDrive\Documents\ITERA\SEMESTER 4\STIMA\ROBOCODE TANK ROYALE\FINAL BOT\PutraBot\obj\Debug\net6.0\PutraBot.genruntimeconfig.cache
 C:\Users\akbar\OneDrive\Documents\ITERA\SEMESTER 4\STIMA\ROBOCODE TANK ROYALE\FINAL BOT\PutraBot\obj\Debug\net6.0\ref\PutraBot.dll
+C:\Users\akbar\OneDrive\Documents\ITERA\SEMESTER 4\STIMA\ROBOCODE TANK ROYALE\FINAL BOT\PutraBot\obj\Debug\net6.0\PutraBot.sourcelink.json

@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("AlternatifBot")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+da311802ca2c124026b7b0828bcf2fb60967a00b")]
 [assembly: System.Reflection.AssemblyProductAttribute("AlternatifBot")]
 [assembly: System.Reflection.AssemblyTitleAttribute("AlternatifBot")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

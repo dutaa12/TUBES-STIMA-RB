@@ -68,3 +68,4 @@ C:\Users\akbar\OneDrive\Documents\ITERA\SEMESTER 4\STIMA\ROBOCODE TANK ROYALE\FI
 C:\Users\akbar\OneDrive\Documents\ITERA\SEMESTER 4\STIMA\ROBOCODE TANK ROYALE\FINAL BOT\AlternatifBot\obj\Debug\net6.0\AlternatifBot.pdb
 C:\Users\akbar\OneDrive\Documents\ITERA\SEMESTER 4\STIMA\ROBOCODE TANK ROYALE\FINAL BOT\AlternatifBot\obj\Debug\net6.0\AlternatifBot.genruntimeconfig.cache
 C:\Users\akbar\OneDrive\Documents\ITERA\SEMESTER 4\STIMA\ROBOCODE TANK ROYALE\FINAL BOT\AlternatifBot\obj\Debug\net6.0\ref\AlternatifBot.dll
+C:\Users\akbar\OneDrive\Documents\ITERA\SEMESTER 4\STIMA\ROBOCODE TANK ROYALE\FINAL BOT\AlternatifBot\obj\Debug\net6.0\AlternatifBot.sourcelink.json

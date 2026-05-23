@@ -68,3 +68,4 @@ C:\Users\akbar\OneDrive\Documents\ITERA\SEMESTER 4\STIMA\ROBOCODE TANK ROYALE\FI
 C:\Users\akbar\OneDrive\Documents\ITERA\SEMESTER 4\STIMA\ROBOCODE TANK ROYALE\FINAL BOT\CelvinBot\obj\Debug\net6.0\CelvinBot.pdb
 C:\Users\akbar\OneDrive\Documents\ITERA\SEMESTER 4\STIMA\ROBOCODE TANK ROYALE\FINAL BOT\CelvinBot\obj\Debug\net6.0\CelvinBot.genruntimeconfig.cache
 C:\Users\akbar\OneDrive\Documents\ITERA\SEMESTER 4\STIMA\ROBOCODE TANK ROYALE\FINAL BOT\CelvinBot\obj\Debug\net6.0\ref\CelvinBot.dll
+C:\Users\akbar\OneDrive\Documents\ITERA\SEMESTER 4\STIMA\ROBOCODE TANK ROYALE\FINAL BOT\CelvinBot\obj\Debug\net6.0\CelvinBot.sourcelink.json
