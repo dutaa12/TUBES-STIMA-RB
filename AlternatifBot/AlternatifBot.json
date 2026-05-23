@@ -1,0 +1,10 @@
+{
+  "name": "AlternatifBot",
+  "version": "1.0",
+  "authors": ["Akbar"],
+  "description": "Survival Greedy Strategy Bot",
+  "gameTypes": ["classic"],
+  "platform": ".Net 6",
+  "programmingLang": "C#",
+  "command": "dotnet run --no-build"
+}

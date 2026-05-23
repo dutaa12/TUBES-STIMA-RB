@@ -1,0 +1,10 @@
+{
+  "name": "PutraBot",
+  "version": "1.0",
+  "authors": ["Putra"],
+  "description": "Dynamic Weighted Strategy Bot",
+  "gameTypes": ["classic"],
+  "platform": ".Net 6",
+  "programmingLang": "C#",
+  "command": "dotnet run --no-build"
+}

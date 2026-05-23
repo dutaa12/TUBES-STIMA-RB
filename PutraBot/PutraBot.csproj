@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <RootNamespace>PutraBot</RootNamespace>
+    <OutputType>Exe</OutputType>
+
+    <!-- Versi .NET -->
+    <TargetFramework>net6.0</TargetFramework>
+
+    <!-- Versi bahasa C# -->
+    <LangVersion>10.0</LangVersion>
+
+    <!-- Fitur tambahan -->
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Robocode.TankRoyale.BotApi" Version="0.30.0" />
+  </ItemGroup>
+
+</Project>
